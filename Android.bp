@@ -4,7 +4,8 @@
 
 soong_namespace {
     imports: [
-        "vendor/oneplus/macan",
+        "vendor/oneplus/sm8650-common",
+        "vendor/oneplus/giuliac",
     ],
 }
 
@@ -24,7 +25,6 @@ cc_prebuilt_library_shared {
                 "libdl",
                 "libm",
                 "liblog",
-                "libMNN",
             ],
         },
     },
@@ -34,7 +34,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libOplusAudioxAidl",
+    name: "liboppo_audiox_sw_effects",
     owner: "oneplus",
     strip: {
         none: true,
@@ -42,21 +42,13 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/odm/lib64/soundfx/libOplusAudioxAidl.so",
+                "proprietary/odm/lib64/soundfx/liboppo_audiox_sw_effects.so",
             ],
             shared_libs: [
-                "libbase",
-                "libutils",
-                "libhidlbase",
-                "libbinder_ndk",
                 "libc",
-                "libc++_shared",
                 "libdl",
                 "liblog",
                 "libm",
-                "libfmq",
-                "libaudioutils",
-                "libcutils",
                 "liboplus_audiox",
             ],
         },

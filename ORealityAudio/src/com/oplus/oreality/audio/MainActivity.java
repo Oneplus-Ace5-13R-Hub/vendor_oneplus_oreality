@@ -323,13 +323,7 @@ public final class MainActivity extends Activity {
         }
 
         int sessionId = intent.getIntExtra(AudioEffect.EXTRA_AUDIO_SESSION, 0);
-        if (sessionId > 0) {
-            Log.i(TAG, "Display audio effect panel for session " + sessionId);
-            ((ORealityApplication) getApplication()).getAudioEffectController()
-                    .addAudioSession(sessionId);
-        } else {
-            Log.i(TAG, "Display audio effect panel without audio session");
-        }
+        Log.i(TAG, "Display audio effect panel for session " + sessionId);
     }
 
     private int dp(int value) {

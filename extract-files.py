@@ -5,7 +5,6 @@
 
 import sys
 
-from extract_utils.fixups_blob import blob_fixup
 from extract_utils.main import ExtractUtils, ExtractUtilsModule
 
 
@@ -13,11 +12,10 @@ module = ExtractUtilsModule(
     'oreality',
     'oneplus',
     device_rel_path='vendor/oneplus/oreality',
-    namespace_imports=['vendor/oneplus/macan'],
-    blob_fixups={
-        'odm/lib64/soundfx/libOplusAudioxAidl.so': blob_fixup()
-        .add_needed('libbase.so'),
-    },
+    namespace_imports=[
+        'vendor/oneplus/sm8650-common',
+        'vendor/oneplus/giuliac',
+    ],
     check_elf=True,
 )
 
