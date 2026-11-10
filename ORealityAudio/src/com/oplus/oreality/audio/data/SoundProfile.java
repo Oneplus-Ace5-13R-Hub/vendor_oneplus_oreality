@@ -3,7 +3,7 @@ package com.oplus.oreality.audio.data;
 public enum SoundProfile {
     SMART("Smart", "Automatically adapts sound to your content.", 6),
     MOVIE("Movie", "Surround sound with clearer voices.", 2),
-    GAMING("Gaming", "Enhances details for immersive gameplay.", 3),
+    GAMING("Gaming", "Enhances details for immersive gameplay.", 7),
     MUSIC("Music", "Rich, balanced sound with customizable EQ.", 1);
 
     private final String title;

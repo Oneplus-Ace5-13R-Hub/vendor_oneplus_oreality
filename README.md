@@ -21,14 +21,14 @@ vendor/oneplus/oreality
 
 ```xml
 <!-- OReality Audio -->
-<library name="oppo_audiox_sw_effects" path="libOplusAudioxAidl.so"/>
+<library name="oppo_audiox_sw_effects" path="liboppo_audiox_sw_effects.so"/>
 ```
 
 **Effects**
 
 ```xml
 <!-- OReality Audio -->
-<effect name="oppo_audiox_sw_effects" library="oppo_audiox_sw_effects" uuid="41f6c0f4-5d8f-11ec-bf63-0242ac130002" type="ec7178ec-e5e1-4432-a3f4-4657e6795210"/>
+<effect name="oppo_audiox_sw_effects" library="oppo_audiox_sw_effects" uuid="41f6c0f4-5d8f-11ec-bf63-0242ac130002" />
 ```
 
 3. Inherit the OReality makefile from your device's makefile:

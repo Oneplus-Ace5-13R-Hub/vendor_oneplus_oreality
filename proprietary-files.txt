@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from OnePlus Ace 6T (PLR110_16.0.10.500(CN01)).
+## are from OnePlus Ace 5 (PKG110_11_A.01 / ColorOS V16.1.0).
 
 # AudioX parameters
 odm/etc/audio/audiox_param/HP_COMMON.bin
@@ -60,9 +60,7 @@ odm/etc/spatializer/HP_MUSIC_BLUETOOTH.bin
 odm/etc/spatializer/HP_MUSIC_DIGITAL.bin
 odm/etc/spatializer/HP_MUSIC_GALILEO.bin
 odm/etc/spatializer/SPAT_AUDIOX_ROOMMODEL_MOVIE.bin
-odm/etc/spatializer/SPAT_AUDIOX_ROOMMODEL_MOVIE_SPK.bin
 odm/etc/spatializer/SPAT_AUDIOX_ROOMMODEL_MUSIC.bin
-odm/etc/spatializer/SPAT_AUDIOX_ROOMMODEL_MUSIC_SPK.bin
 odm/etc/spatializer/SPK_MOVIE_lvl1.bin
 odm/etc/spatializer/SPK_MOVIE_lvl10.bin
 odm/etc/spatializer/SPK_MOVIE_lvl2.bin
@@ -76,4 +74,4 @@ odm/etc/spatializer/SPK_MOVIE_lvl9.bin
 
 # AudioX libraries
 odm/lib64/liboplus_audiox.so
-odm/lib64/soundfx/libOplusAudioxAidl.so
+odm/lib64/soundfx/liboppo_audiox_sw_effects.so
