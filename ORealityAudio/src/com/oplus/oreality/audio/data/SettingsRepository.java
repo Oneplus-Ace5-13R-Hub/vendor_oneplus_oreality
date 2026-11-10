@@ -10,6 +10,10 @@ public final class SettingsRepository {
     private static final String KEY_EQ_GAINS = "eq_gains";
     private static final int EQ_BAND_COUNT = 10;
 
+    // Bass-enhanced equalizer gains: boost low frequencies for better bass response
+    // Bands: 31Hz, 62Hz, 125Hz, 250Hz, 500Hz, 1KHz, 2KHz, 4KHz, 8KHz, 16KHz
+    private static final int[] BASS_ENHANCED_GAINS = {3, 3, 2, 1, 0, 0, 0, 0, 0, 0};
+
     private final SharedPreferences prefs;
 
     public SettingsRepository(Context context) {
@@ -36,6 +40,8 @@ public final class SettingsRepository {
         int[] gains = new int[EQ_BAND_COUNT];
         String value = prefs.getString(equalizerKey(profile), prefs.getString(KEY_EQ_GAINS, ""));
         if (value == null || value.isEmpty()) {
+            // Apply bass-enhanced default gains for better low-frequency response
+            System.arraycopy(BASS_ENHANCED_GAINS, 0, gains, 0, EQ_BAND_COUNT);
             return gains;
         }
 
@@ -66,16 +72,17 @@ public final class SettingsRepository {
     }
 
     public void resetEqualizerGains(SoundProfile profile) {
-        prefs.edit().putString(equalizerKey(profile), emptyEqualizerValue()).apply();
+        // Reset to bass-enhanced defaults for improved low-frequency response
+        prefs.edit().putString(equalizerKey(profile), emptyEqualizerValueBass()).apply();
     }
 
-    private static String emptyEqualizerValue() {
+    private static String emptyEqualizerValueBass() {
         StringBuilder builder = new StringBuilder();
         for (int i = 0; i < EQ_BAND_COUNT; i++) {
             if (i > 0) {
                 builder.append(',');
             }
-            builder.append(0);
+            builder.append(BASS_ENHANCED_GAINS[i]);
         }
         return builder.toString();
     }
