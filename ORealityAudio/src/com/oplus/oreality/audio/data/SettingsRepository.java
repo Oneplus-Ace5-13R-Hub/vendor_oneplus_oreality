@@ -13,7 +13,9 @@ public final class SettingsRepository {
     // Bass-enhanced equalizer gains: boost low frequencies for better bass response
     // and reduce sharp high frequencies for warmer sound.
     // Bands: 31Hz, 62Hz, 125Hz, 250Hz, 500Hz, 1KHz, 2KHz, 4KHz, 8KHz, 16KHz
-    private static final int[] BASS_ENHANCED_GAINS = {4, 3, 2, 1, 0, 0, -1, -1, -1, -1};
+    // Modified: Increased bass gain for louder, more present low-end while
+    // keeping high-frequency cuts (especially 2KHz) to prevent metallic resonance.
+    private static final int[] BASS_ENHANCED_GAINS = {6, 5, 4, 3, 2, 1, -1, -1, -1, -1};
 
     private final SharedPreferences prefs;
 
